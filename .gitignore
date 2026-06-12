@@ -1,0 +1,20 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+
+# Env files (ignore real credentials, keep .example templates tracked)
+.env
+.env.test
+
+# Uploads and temporary directories
+uploads/
+uploads_test/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS metadata
+.DS_Store
