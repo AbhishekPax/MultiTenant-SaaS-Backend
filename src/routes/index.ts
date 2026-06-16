@@ -1,0 +1,11 @@
+import { Router } from 'express';
+import businessRoutes from './business.routes';
+import schemaRoutes from './schema.routes';
+import customerRoutes from './customer.routes';
+import bulkUploadRoutes from './bulk-upload.routes';
+const router = Router();
+router.use('/business', businessRoutes);       
+router.use('/schema', schemaRoutes);           
+router.use('/customer', customerRoutes);       
+router.use('/bulk-upload', bulkUploadRoutes);  
+export default router;
